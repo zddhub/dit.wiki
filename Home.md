@@ -1,7 +1,8 @@
 Welcome to the dit wiki!
 
 如果你可以读懂中文，以下的链接可以帮助你更好的了解 dit。
-if you do not understand Chinese, please read code directly.
+
+if you do not understand Chinese, please read [code](https://github.com/zddhub/dit) directly.
 
 
 - [为什么我要做Dit](http://www.zddhub.com/fun/2015/07/31/why-i-make-dit/)
