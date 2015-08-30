@@ -10,6 +10,6 @@ if you do not understand Chinese, please read [code](https://github.com/zddhub/d
 - [数据结构篇](http://www.zddhub.com/fun/2015/08/05/dit-struct/)
 - 交互篇
 - 网络篇
-- 测试篇
+- [测试篇](http://www.zddhub.com/fun/2015/08/30/dit-test/)
 - 算法篇
 - 脚本篇
